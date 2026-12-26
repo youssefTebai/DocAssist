@@ -1,0 +1,6 @@
+{
+ "modele": "tfidf",
+ "seed": 42,
+ "secondes_entrainement": 103.0,
+ "secondes_prediction_val": 1.22
+}

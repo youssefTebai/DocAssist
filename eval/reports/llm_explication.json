@@ -1,0 +1,439 @@
+{
+ "manuels": {
+  "modele": "qwen3:4b-instruct",
+  "n": 30,
+  "abstentions": 0,
+  "acceptes": 30,
+  "duree_mediane_s": 4.3,
+  "duree_max_s": 14.4,
+  "details": [
+   {
+    "id": "M01",
+    "secondes": 14.4,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 88 %\n- Bronchiectasies : 7 %\n- Bronchite : 5 %\nSignes présents :\n- BPCO\n- toux\n- essoufflement\n- toux productive\n- statut de fumeur quotidien\nSignes absents :\n- crachats sanglants\n- fièvre",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (88 %), puis Bronchiectasies (7 %). Le récit rapporte BPCO, toux, essoufflement, toux productive, statut de fumeur quotidien. Pas de crachats sanglants, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M02",
+    "secondes": 5.1,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 49 %\n- Possible influenza ou syndrome virémique typique : 46 %\n- Laryngite aigue : 4 %\nSignes présents :\n- fréquentation d'une garderie\n- fièvre\n- frissons\n- mal de gorge\nSignes absents :\n- congestion nasale\n- toux",
+    "texte": "Le système propose d'abord IVRS ou virémie (49 %), puis Possible influenza ou syndrome virémique typique (46 %). Le récit rapporte fréquentation d'une garderie, fièvre, frissons, mal de gorge. Pas de congestion nasale, pas de toux.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M03",
+    "secondes": 4.8,
+    "faits": "Hypothèses proposées par le système :\n- Laryngite aigue : 99 %\n- Épiglottite : 1 %\nSignes présents :\n- toux\n- vaccins à jour\n- modification de la voix\n- fréquentation d'une garderie\n- fièvre\nSignes absents :\n- essoufflement",
+    "texte": "Le système propose d'abord Laryngite aigue (99 %), puis Épiglottite (1 %). Le récit rapporte toux, vaccins à jour, modification de la voix, fréquentation d'une garderie, fièvre. Pas d'essoufflement.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M04",
+    "secondes": 4.4,
+    "faits": "Hypothèses proposées par le système :\n- OAP/Surcharge pulmonaire : 100 %\nSignes présents :\n- hypertension artérielle\n- insuffisance cardiaque\n- gonflement\n- toux\n- essoufflement\nSignes absents :\n- statut de fumeur quotidien\n- fièvre",
+    "texte": "Le système propose d'abord OAP/Surcharge pulmonaire (100 %). Le récit rapporte hypertension artérielle, insuffisance cardiaque, gonflement, toux, essoufflement. Pas de statut de fumeur quotidien, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M05",
+    "secondes": 4.0,
+    "faits": "Hypothèses proposées par le système :\n- Asthme exacerbé ou bronchospasme : 100 %\nSignes présents :\n- rhume récent\n- asthme\n- sifflements respiratoires\n- recrudescence nocturne des symptômes\n- essoufflement\nSignes absents : aucun",
+    "texte": "Le système propose d'abord Asthme exacerbé ou bronchospasme (100 %). Le récit rapporte rhume récent, asthme, sifflements respiratoires, recrudescence nocturne des symptômes, essoufflement.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M06",
+    "secondes": 4.2,
+    "faits": "Hypothèses proposées par le système :\n- Embolie pulmonaire : 70 %\n- Épiglottite : 28 %\nSignes présents :\n- douleur thoracique à l'inspiration profonde\n- douleur\n- essoufflement\nSignes absents :\n- toux\n- fièvre",
+    "texte": "Le système propose d'abord Embolie pulmonaire (70 %), puis Épiglottite (28 %). Le récit rapporte douleur thoracique à l'inspiration profonde, douleur, essoufflement. Pas de toux, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M07",
+    "secondes": 3.5,
+    "faits": "Hypothèses proposées par le système :\n- Embolie pulmonaire : 100 %\nSignes présents :\n- intervention chirurgicale récente\n- crachats sanglants\n- douleur\n- essoufflement\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Embolie pulmonaire (100 %). Le récit rapporte intervention chirurgicale récente, crachats sanglants, douleur, essoufflement. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M08",
+    "secondes": 5.0,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 85 %\n- Possible influenza ou syndrome virémique typique : 15 %\nSignes présents :\n- rhume récent\n- douleurs musculaires\n- congestion nasale\n- mal de gorge\nSignes absents :\n- toux\n- fièvre",
+    "texte": "Le système propose d'abord IVRS ou virémie (85 %), puis Possible influenza ou syndrome virémique typique (15 %). Le récit rapporte rhume récent, douleurs musculaires, congestion nasale, mal de gorge. Pas de toux, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M09",
+    "secondes": 6.7,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 96 %\n- Pneumonie : 4 %\nSignes présents :\n- fatigue\n- toux\n- douleur thoracique à l'inspiration profonde\n- sueurs abondantes\n- douleur\n- toux productive\n- incapacité de faire ses activités\n- fièvre\n- frissons\nSignes absents :\n- crachats sanglants",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (96 %), puis Pneumonie (4 %). Le récit rapporte fatigue, toux, douleur thoracique à l'inspiration profonde, sueurs abondantes, douleur, toux productive, incapacité de faire ses activités, fièvre, frissons. Pas de crachats sanglants.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M10",
+    "secondes": 4.7,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 71 %\n- Pharyngite virale : 28 %\nSignes présents :\n- congestion nasale\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- fièvre\nSignes absents :\n- toux",
+    "texte": "Le système propose d'abord IVRS ou virémie (71 %), puis Pharyngite virale (28 %). Le récit rapporte congestion nasale, foyer d'au moins quatre personnes, fréquentation d'une garderie, fièvre. Pas de toux.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M11",
+    "secondes": 4.7,
+    "faits": "Hypothèses proposées par le système :\n- Laryngite aigue : 80 %\n- Épiglottite : 14 %\n- Exacerbation aigue de MPOC et/ou surinfection associée : 2 %\n- IVRS ou virémie : 1 %\n- Bronchite : 1 %\nSignes présents :\n- toux\n- modification de la voix\n- consommation excessive d'alcool\n- statut de fumeur quotidien\n- mal de gorge\nSignes absents :\n- essoufflement\n- fièvre",
+    "texte": "Le système propose d'abord Laryngite aigue (80 %), puis Épiglottite (14 %). Le récit rapporte toux, modification de la voix, consommation excessive d'alcool, statut de fumeur quotidien, mal de gorge. Pas d'essoufflement, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M12",
+    "secondes": 3.2,
+    "faits": "Hypothèses proposées par le système :\n- Rhinite allergique : 99 %\nSignes présents :\n- congestion nasale\n- terrain allergique\nSignes absents :\n- toux\n- douleur\n- fièvre\n- mal de gorge",
+    "texte": "Le système propose d'abord Rhinite allergique (99 %). Le récit rapporte congestion nasale, terrain allergique. Pas de toux, pas de douleur, pas de fièvre, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M13",
+    "secondes": 4.3,
+    "faits": "Hypothèses proposées par le système :\n- OAP/Surcharge pulmonaire : 100 %\nSignes présents :\n- hypertension artérielle\n- insuffisance cardiaque\n- toux\n- sueurs abondantes\n- essoufflement\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord OAP/Surcharge pulmonaire (100 %). Le récit rapporte hypertension artérielle, insuffisance cardiaque, toux, sueurs abondantes, essoufflement. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M14",
+    "secondes": 4.0,
+    "faits": "Hypothèses proposées par le système :\n- Asthme exacerbé ou bronchospasme : 99 %\nSignes présents :\n- asthme\n- toux\n- vaccins à jour\n- sifflements respiratoires\n- asthme familial\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Asthme exacerbé ou bronchospasme (99 %). Le récit rapporte asthme, toux, vaccins à jour, sifflements respiratoires, asthme familial. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M15",
+    "secondes": 5.2,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 98 %\n- Bronchite : 2 %\nSignes présents :\n- BPCO\n- toux\n- sifflements respiratoires\n- essoufflement\n- toux productive\n- statut de fumeur quotidien\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (98 %), puis Bronchite (2 %). Le récit rapporte BPCO, toux, sifflements respiratoires, essoufflement, toux productive, statut de fumeur quotidien. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M16",
+    "secondes": 4.4,
+    "faits": "Hypothèses proposées par le système :\n- Bronchiectasies : 89 %\n- Possible influenza ou syndrome virémique typique : 9 %\n- Pneumonie : 2 %\nSignes présents :\n- fatigue\n- toux\n- immunodépression\n- essoufflement\n- fièvre\n- frissons\nSignes absents :\n- crachats sanglants",
+    "texte": "Le système propose d'abord Bronchiectasies (89 %), puis Possible influenza ou syndrome virémique typique (9 %). Le récit rapporte fatigue, toux, immunodépression, essoufflement, fièvre, frissons. Pas de crachats sanglants.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M17",
+    "secondes": 4.0,
+    "faits": "Hypothèses proposées par le système :\n- Bronchite : 86 %\n- Rhinosinusite chronique : 8 %\n- Otite moyenne aigue (OMA) : 4 %\n- Laryngite aigue : 1 %\nSignes présents :\n- rhume récent\n- congestion nasale\n- toux\n- recrudescence nocturne des symptômes\n- douleur\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Bronchite (86 %), puis Rhinosinusite chronique (8 %). Le récit rapporte rhume récent, congestion nasale, toux, recrudescence nocturne des symptômes, douleur. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M18",
+    "secondes": 5.8,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 58 %\n- Laryngite aigue : 39 %\nSignes présents :\n- reflux gastro-œsophagien\n- toux\n- modification de la voix\nSignes absents :\n- essoufflement\n- statut de fumeur quotidien\n- fièvre",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (58 %), puis Laryngite aigue (39 %). Le récit rapporte reflux gastro-œsophagien, toux, modification de la voix. Pas d'essoufflement, pas de statut de fumeur quotidien, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M19",
+    "secondes": 5.1,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 90 %\n- IVRS ou virémie : 7 %\n- Pharyngite virale : 1 %\nSignes présents :\n- douleurs musculaires\n- fatigue\n- toux\n- contact avec un cas similaire\n- douleur\n- incapacité de faire ses activités\n- fièvre\nSignes absents :\n- congestion nasale\n- mal de gorge",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (90 %), puis IVRS ou virémie (7 %). Le récit rapporte douleurs musculaires, fatigue, toux, contact avec un cas similaire, douleur, incapacité de faire ses activités, fièvre. Pas de congestion nasale, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M20",
+    "secondes": 3.5,
+    "faits": "Hypothèses proposées par le système :\n- Laryngite aigue : 78 %\n- IVRS ou virémie : 21 %\nSignes présents :\n- rhume récent\n- congestion nasale\n- toux\n- foyer d'au moins quatre personnes\n- fièvre\nSignes absents : aucun",
+    "texte": "Le système propose d'abord Laryngite aigue (78 %), puis IVRS ou virémie (21 %). Le récit rapporte rhume récent, congestion nasale, toux, foyer d'au moins quatre personnes, fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M21",
+    "secondes": 2.7,
+    "faits": "Hypothèses proposées par le système :\n- Épiglottite : 100 %\nSignes présents :\n- fatigue\n- modification de la voix\n- essoufflement\n- fièvre\n- mal de gorge\nSignes absents :\n- toux",
+    "texte": "Le système propose d'abord Épiglottite (100 %). Le récit rapporte fatigue, modification de la voix, essoufflement, fièvre, mal de gorge. Pas de toux.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M22",
+    "secondes": 4.7,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 70 %\n- Pneumonie : 21 %\n- Exacerbation aigue de MPOC et/ou surinfection associée : 3 %\n- Bronchiectasies : 3 %\n- OAP/Surcharge pulmonaire : 1 %\nSignes présents :\n- perte d'appétit\n- fatigue\n- toux\n- crachats sanglants\n- sueurs abondantes\n- statut de fumeur quotidien\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (70 %), puis Pneumonie (21 %). Le récit rapporte perte d'appétit, fatigue, toux, crachats sanglants, sueurs abondantes, statut de fumeur quotidien. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M23",
+    "secondes": 3.1,
+    "faits": "Hypothèses proposées par le système :\n- Embolie pulmonaire : 100 %\nSignes présents :\n- perte de connaissance\n- intervention chirurgicale récente\n- douleur\n- essoufflement\nSignes absents :\n- toux\n- fièvre",
+    "texte": "Le système propose d'abord Embolie pulmonaire (100 %). Le récit rapporte perte de connaissance, intervention chirurgicale récente, douleur, essoufflement. Pas de toux, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M24",
+    "secondes": 4.3,
+    "faits": "Hypothèses proposées par le système :\n- Bronchiectasies : 96 %\n- IVRS ou virémie : 4 %\nSignes présents :\n- antécédent de pneumonie\n- toux\n- exposition régulière à la fumée de cigarette\n- toux productive\nSignes absents :\n- crachats sanglants\n- fièvre",
+    "texte": "Le système propose d'abord Bronchiectasies (96 %), puis IVRS ou virémie (4 %). Le récit rapporte antécédent de pneumonie, toux, exposition régulière à la fumée de cigarette, toux productive. Pas de crachats sanglants, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M25",
+    "secondes": 3.8,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 96 %\n- Laryngite aigue : 3 %\nSignes présents :\n- vie dans une grande ville\n- foyer d'au moins quatre personnes\n- fièvre\n- mal de gorge\nSignes absents :\n- congestion nasale\n- toux",
+    "texte": "Le système propose d'abord IVRS ou virémie (96 %), puis Laryngite aigue (3 %). Le récit rapporte vie dans une grande ville, foyer d'au moins quatre personnes, fièvre, mal de gorge. Pas de congestion nasale, pas de toux.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M26",
+    "secondes": 4.2,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 99 %\nSignes présents :\n- antécédent de pneumonie\n- sifflements respiratoires\n- essoufflement\n- statut de fumeur quotidien\nSignes absents :\n- asthme",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (99 %). Le récit rapporte antécédent de pneumonie, sifflements respiratoires, essoufflement, statut de fumeur quotidien. Pas d'asthme.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M27",
+    "secondes": 3.3,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 100 %\nSignes présents :\n- rougeurs cutanées\n- douleurs musculaires\n- toux\n- immunodépression\n- fièvre\nSignes absents :\n- gonflement",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (100 %). Le récit rapporte rougeurs cutanées, douleurs musculaires, toux, immunodépression, fièvre. Pas de gonflement.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M28",
+    "secondes": 4.3,
+    "faits": "Hypothèses proposées par le système :\n- Rhinite allergique : 95 %\n- Asthme exacerbé ou bronchospasme : 5 %\nSignes présents :\n- asthme\n- toux\n- recrudescence nocturne des symptômes\n- terrain allergique\n- asthme familial\nSignes absents :\n- fièvre",
+    "texte": "Le système propose d'abord Rhinite allergique (95 %), puis Asthme exacerbé ou bronchospasme (5 %). Le récit rapporte asthme, toux, recrudescence nocturne des symptômes, terrain allergique, asthme familial. Pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M29",
+    "secondes": 3.6,
+    "faits": "Hypothèses proposées par le système :\n- OAP/Surcharge pulmonaire : 73 %\n- Embolie pulmonaire : 24 %\n- Épiglottite : 2 %\nSignes présents :\n- gonflement\n- douleur\n- essoufflement\nSignes absents :\n- toux\n- fièvre",
+    "texte": "Le système propose d'abord OAP/Surcharge pulmonaire (73 %), puis Embolie pulmonaire (24 %). Le récit rapporte gonflement, douleur, essoufflement. Pas de toux, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "M30",
+    "secondes": 3.9,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 98 %\n- Pharyngite virale : 1 %\nSignes présents :\n- congestion nasale\n- douleur\nSignes absents :\n- toux\n- statut de fumeur quotidien\n- fièvre",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (98 %), puis Pharyngite virale (1 %). Le récit rapporte congestion nasale, douleur. Pas de toux, pas de statut de fumeur quotidien, pas de fièvre.",
+    "statut": "accepte"
+   }
+  ]
+ },
+ "validation": {
+  "modele": "qwen3:4b-instruct",
+  "n": 29,
+  "abstentions": 1,
+  "acceptes": 29,
+  "duree_mediane_s": 7.7,
+  "duree_max_s": 27.7,
+  "details": [
+   {
+    "id": "V2413",
+    "secondes": 27.7,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 34 %\n- Laryngite aigue : 25 %\n- Rhinite allergique : 14 %\n- Bronchiectasies : 7 %\n- Bronchite : 6 %\nSignes présents :\n- toux\n- fièvre\nSignes absents :\n- antécédent de pneumonie\n- gonflement\n- congestion nasale\n- frissons",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (34 %), puis Laryngite aigue (25 %). Le récit rapporte toux, fièvre. Pas d'antécédent de pneumonie, pas de gonflement, pas de congestion nasale, pas de frissons.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1139",
+    "secondes": 6.4,
+    "faits": "Hypothèses proposées par le système :\n- Bronchiectasies : 100 %\nSignes présents :\n- antécédent de pneumonie\n- asthme\n- crachats sanglants\n- essoufflement\nSignes absents :\n- douleurs musculaires\n- toux\n- sifflements respiratoires\n- douleur\n- statut de fumeur quotidien",
+    "texte": "Le système propose d'abord Bronchiectasies (100 %). Le récit rapporte antécédent de pneumonie, asthme, crachats sanglants, essoufflement. Pas de douleurs musculaires, pas de toux, pas de sifflements respiratoires, pas de douleur, pas de statut de fumeur quotidien.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V26",
+    "secondes": 12.1,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- douleurs musculaires\n- congestion nasale\n- toux\n- exposition régulière à la fumée de cigarette\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- sueurs abondantes\n- douleur\n- toux productive\n- statut de fumeur quotidien\n- fièvre\n- mal de gorge\nSignes absents :\n- rhume récent\n- asthme\n- rougeurs cutanées\n- fatigue\n- vaccins à jour\n- terrain allergique",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte douleurs musculaires, congestion nasale, toux, exposition régulière à la fumée de cigarette, foyer d'au moins quatre personnes, fréquentation d'une garderie, sueurs abondantes, douleur, toux productive, statut de fumeur quotidien, fièvre, mal de gorge. Pas de rhume récent, pas d'asthme, pas de rougeurs cutanées, pas de fatigue, pas de vaccins à jour, pas de terrain allergique.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V653",
+    "secondes": 13.3,
+    "faits": "Hypothèses proposées par le système :\n- Asthme exacerbé ou bronchospasme : 100 %\nSignes présents :\n- rhume récent\n- asthme\n- vie dans une grande ville\n- sifflements respiratoires\n- exposition régulière à la fumée de cigarette\n- terrain allergique\n- essoufflement\n- statut de fumeur quotidien\n- asthme familial\nSignes absents :\n- congestion nasale\n- intervention chirurgicale récente\n- immunodépression\n- contact avec un cas similaire\n- crachats sanglants",
+    "texte": "Le système propose d'abord Asthme exacerbé ou bronchospasme (100 %). Le récit rapporte rhume récent, asthme, vie dans une grande ville, sifflements respiratoires, exposition régulière à la fumée de cigarette, terrain allergique, essoufflement, statut de fumeur quotidien, asthme familial. Pas de congestion nasale, pas d'intervention chirurgicale récente, pas d'immunodépression, pas de contact avec un cas similaire, pas de crachats sanglants.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2859",
+    "secondes": 7.3,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 91 %\n- Pharyngite virale : 4 %\n- Bronchite : 3 %\n- IVRS ou virémie : 2 %\nSignes présents :\n- congestion nasale\n- toux\n- douleur\n- fièvre\nSignes absents :\n- asthme\n- fatigue\n- intervention chirurgicale récente",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (91 %), puis Pharyngite virale (4 %). Le récit rapporte congestion nasale, toux, douleur, fièvre. Pas d'asthme, pas d'fatigue, pas d'intervention chirurgicale récente.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1731",
+    "secondes": 7.8,
+    "faits": "Hypothèses proposées par le système :\n- Pharyngite virale : 100 %\nSignes présents :\n- toux\n- immunodépression\n- contact avec un cas similaire\n- douleur\n- statut de fumeur quotidien\n- fièvre\nSignes absents :\n- modification de la voix\n- foyer d'au moins quatre personnes\n- toux productive",
+    "texte": "Le système propose d'abord Pharyngite virale (100 %). Le récit rapporte toux, immunodépression, contact avec un cas similaire, douleur, statut de fumeur quotidien, fièvre. Pas de modification de la voix, pas de foyer d'au moins quatre personnes, pas de toux productive.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1393",
+    "secondes": 10.4,
+    "faits": "Hypothèses proposées par le système :\n- Rhinosinusite chronique : 100 %\nSignes présents :\n- rhume récent\n- antécédent de pneumonie\n- asthme\n- reflux gastro-œsophagien\n- congestion nasale\n- toux\n- douleur\nSignes absents :\n- modification de la voix\n- recrudescence nocturne des symptômes\n- essoufflement\n- fièvre\n- frissons",
+    "texte": "Le système propose d'abord Rhinosinusite chronique (100 %). Le récit rapporte rhume récent, antécédent de pneumonie, asthme, reflux gastro-œsophagien, congestion nasale, toux, douleur. Pas de modification de la voix, pas de recrudescence nocturne des symptômes, pas d'essoufflement, pas de fièvre, pas de frissons.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1138",
+    "secondes": 12.2,
+    "faits": "Hypothèses proposées par le système :\n- Épiglottite : 100 %\nSignes présents :\n- hypertension artérielle\n- modification de la voix\n- douleur\n- consommation excessive d'alcool\n- fièvre\nSignes absents :\n- insuffisance cardiaque\n- vaccins à jour\n- douleur thoracique à l'inspiration profonde\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- incapacité de faire ses activités",
+    "texte": "Le système propose d'abord Épiglottite (100 %). Le récit rapporte hypertension artérielle, modification de la voix, douleur, consommation excessive d'alcool, fièvre. Pas d'insuffisance cardiaque, pas de vaccins à jour, pas de douleur thoracique à l'inspiration profonde, pas de foyer d'au moins quatre personnes, pas de fréquentation d'une garderie, pas d'incapacité de faire ses activités.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V636",
+    "secondes": 9.1,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 100 %\nSignes présents :\n- rougeurs cutanées\n- douleurs musculaires\n- toux\n- immunodépression\n- sueurs abondantes\n- douleur\n- incapacité de faire ses activités\n- fièvre\nSignes absents :\n- contact avec un cas similaire\n- mal de gorge",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (100 %). Le récit rapporte rougeurs cutanées, douleurs musculaires, toux, immunodépression, sueurs abondantes, douleur, incapacité de faire ses activités, fièvre. Pas de contact avec un cas similaire, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V881",
+    "secondes": 6.0,
+    "faits": "Hypothèses proposées par le système :\n- Laryngite aigue : 100 %\nSignes présents :\n- rhume récent\n- modification de la voix\n- douleur\n- statut de fumeur quotidien\nSignes absents :\n- gonflement\n- frissons",
+    "texte": "Le système propose d'abord Laryngite aigue (100 %). Le récit rapporte rhume récent, modification de la voix, douleur, statut de fumeur quotidien. Pas de gonflement, pas de frissons.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1378",
+    "secondes": 12.4,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- douleurs musculaires\n- toux\n- exposition régulière à la fumée de cigarette\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- sueurs abondantes\n- douleur\n- toux productive\n- statut de fumeur quotidien\n- fièvre\n- mal de gorge\nSignes absents :\n- BPCO\n- rougeurs cutanées\n- perte d'appétit\n- immunodépression",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte douleurs musculaires, toux, exposition régulière à la fumée de cigarette, foyer d'au moins quatre personnes, fréquentation d'une garderie, sueurs abondantes, douleur, toux productive, statut de fumeur quotidien, fièvre, mal de gorge. Pas de BPCO, pas de rougeurs cutanées, pas de perte d'appétit, pas d'immunodépression.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V418",
+    "secondes": 9.0,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- toux\n- exposition régulière à la fumée de cigarette\n- fréquentation d'une garderie\n- toux productive\n- statut de fumeur quotidien\n- fièvre\nSignes absents :\n- douleurs musculaires\n- congestion nasale\n- crachats sanglants\n- douleur",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte toux, exposition régulière à la fumée de cigarette, fréquentation d'une garderie, toux productive, statut de fumeur quotidien, fièvre. Pas de douleurs musculaires, pas de congestion nasale, pas de crachats sanglants, pas de douleur.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V379",
+    "secondes": 12.2,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- douleurs musculaires\n- toux\n- exposition régulière à la fumée de cigarette\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- sueurs abondantes\n- douleur\n- statut de fumeur quotidien\n- fièvre\n- mal de gorge\nSignes absents :\n- insuffisance cardiaque\n- BPCO\n- asthme\n- vaccins à jour\n- recrudescence nocturne des symptômes\n- toux productive",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte douleurs musculaires, toux, exposition régulière à la fumée de cigarette, foyer d'au moins quatre personnes, fréquentation d'une garderie, sueurs abondantes, douleur, statut de fumeur quotidien, fièvre, mal de gorge. Pas d'insuffisance cardiaque, pas de BPCO, pas d'asthme, pas de vaccins à jour, pas de recrudescence nocturne des symptômes, pas de toux productive.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1556",
+    "secondes": 6.1,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 87 %\n- Pharyngite virale : 5 %\n- Bronchite : 4 %\n- IVRS ou virémie : 3 %\nSignes présents :\n- congestion nasale\n- toux\n- douleur\n- fièvre\nSignes absents :\n- foyer d'au moins quatre personnes\n- statut de fumeur quotidien",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (87 %), puis Pharyngite virale (5 %). Le récit rapporte congestion nasale, toux, douleur, fièvre. Pas de foyer d'au moins quatre personnes, pas de statut de fumeur quotidien.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V396",
+    "secondes": 7.7,
+    "faits": "Hypothèses proposées par le système :\n- Possible influenza ou syndrome virémique typique : 100 %\nSignes présents :\n- rougeurs cutanées\n- douleurs musculaires\n- perte d'appétit\n- congestion nasale\n- toux\n- sueurs abondantes\n- douleur\n- essoufflement\n- fièvre\nSignes absents :\n- recrudescence nocturne des symptômes\n- foyer d'au moins quatre personnes",
+    "texte": "Le système propose d'abord Possible influenza ou syndrome virémique typique (100 %). Le récit rapporte rougeurs cutanées, douleurs musculaires, perte d'appétit, congestion nasale, toux, sueurs abondantes, douleur, essoufflement, fièvre. Pas de recrudescence nocturne des symptômes, pas de foyer d'au moins quatre personnes.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1470",
+    "secondes": 7.9,
+    "faits": "Hypothèses proposées par le système :\n- Embolie pulmonaire : 100 %\nSignes présents :\n- gonflement\n- perte de connaissance\n- douleur thoracique à l'inspiration profonde\n- crachats sanglants\n- douleur\nSignes absents :\n- asthme\n- contact avec un cas similaire\n- statut de fumeur quotidien",
+    "texte": "Le système propose d'abord Embolie pulmonaire (100 %). Le récit rapporte gonflement, perte de connaissance, douleur thoracique à l'inspiration profonde, crachats sanglants, douleur. Pas d'asthme, pas de contact avec un cas similaire, pas de statut de fumeur quotidien.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1408",
+    "secondes": 7.7,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 97 %\n- Pharyngite virale : 3 %\nSignes présents :\n- congestion nasale\n- douleur\nSignes absents :\n- douleurs musculaires\n- intervention chirurgicale récente\n- vaccins à jour\n- immunodépression\n- essoufflement\n- statut de fumeur quotidien",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (97 %), puis Pharyngite virale (3 %). Le récit rapporte congestion nasale, douleur. Pas de douleurs musculaires, pas d'intervention chirurgicale récente, pas de vaccins à jour, pas d'immunodépression, pas d'essoufflement, pas de statut de fumeur quotidien.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2472",
+    "secondes": 7.3,
+    "faits": "Hypothèses proposées par le système :\n- Otite moyenne aigue (OMA) : 95 %\n- Pharyngite virale : 3 %\nSignes présents :\n- congestion nasale\n- douleur\n- fièvre\nSignes absents :\n- insuffisance cardiaque\n- BPCO\n- sifflements respiratoires\n- fréquentation d'une garderie\n- sueurs abondantes\n- toux productive\n- mal de gorge",
+    "texte": "Le système propose d'abord Otite moyenne aigue (OMA) (95 %), puis Pharyngite virale (3 %). Le récit rapporte congestion nasale, douleur, fièvre. Pas de insuffisance cardiaque, pas de BPCO, pas de sifflements respiratoires, pas de fréquentation d'une garderie, pas de sueurs abondantes, pas de toux productive, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1083",
+    "secondes": 7.4,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 100 %\nSignes présents :\n- reflux gastro-œsophagien\n- toux\n- sifflements respiratoires\n- consommation excessive d'alcool\n- statut de fumeur quotidien\nSignes absents :\n- perte d'appétit\n- terrain allergique\n- douleur\n- essoufflement\n- toux productive\n- fièvre",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (100 %). Le récit rapporte reflux gastro-œsophagien, toux, sifflements respiratoires, consommation excessive d'alcool, statut de fumeur quotidien. Pas de perte d'appétit, pas de terrain allergique, pas de douleur, pas d'essoufflement, pas de toux productive, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V177",
+    "secondes": 7.1,
+    "faits": "Hypothèses proposées par le système :\n- Bronchite : 100 %\nSignes présents :\n- BPCO\n- toux\n- vaccins à jour\n- recrudescence nocturne des symptômes\n- douleur\n- essoufflement\n- toux productive\n- statut de fumeur quotidien\n- fièvre\nSignes absents :\n- asthme\n- exposition régulière à la fumée de cigarette\n- crachats sanglants\n- foyer d'au moins quatre personnes",
+    "texte": "Le système propose d'abord Bronchite (100 %). Le récit rapporte BPCO, toux, vaccins à jour, recrudescence nocturne des symptômes, douleur, essoufflement, toux productive, statut de fumeur quotidien, fièvre. Pas d'asthme, pas d'exposition régulière à la fumée de cigarette, pas de crachats sanglants, pas de foyer d'au moins quatre personnes.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2988",
+    "secondes": 10.4,
+    "faits": "Hypothèses proposées par le système :\n- Pneumonie : 100 %\nSignes présents :\n- insuffisance cardiaque\n- antécédent de pneumonie\n- BPCO\n- asthme\n- rougeurs cutanées\n- douleurs musculaires\n- fatigue\n- congestion nasale\n- toux\n- recrudescence nocturne des symptômes\n- douleur thoracique à l'inspiration profonde\n- douleur\n- essoufflement\n- toux productive\n- statut de fumeur quotidien\n- frissons\nSignes absents :\n- reflux gastro-œsophagien\n- sifflements respiratoires\n- crachats sanglants\n- fréquentation d'une garderie\n- consommation excessive d'alcool\n- fièvre",
+    "texte": "Le système propose d'abord Pneumonie (100 %). Le récit rapporte insuffisance cardiaque, antécédent de pneumonie, BPCO, asthme, rougeurs cutanées, douleurs musculaires, fatigue, congestion nasale, toux, recrudescence nocturne des symptômes, douleur thoracique à l'inspiration profonde, douleur, essoufflement, toux productive, statut de fumeur quotidien, frissons. Pas de reflux gastro-œsophagien, pas de sifflements respiratoires, pas de crachats sanglants, pas de fréquentation d'une garderie, pas de consommation excessive d'alcool, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1881",
+    "secondes": 4.7,
+    "faits": "Hypothèses proposées par le système :\n- Épiglottite : 100 %\nSignes présents :\n- modification de la voix\n- douleur\n- essoufflement\n- consommation excessive d'alcool\nSignes absents :\n- antécédent de pneumonie\n- BPCO\n- reflux gastro-œsophagien\n- mal de gorge",
+    "texte": "Le système propose d'abord Épiglottite (100 %). Le récit rapporte modification de la voix, douleur, essoufflement, consommation excessive d'alcool. Pas d'antécédent de pneumonie, pas de BPCO, pas de reflux gastro-œsophagien, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2196",
+    "secondes": 5.2,
+    "faits": "Hypothèses proposées par le système :\n- Asthme exacerbé ou bronchospasme : 100 %\nSignes présents :\n- rhume récent\n- asthme\n- vie dans une grande ville\n- sifflements respiratoires\n- terrain allergique\n- asthme familial\nSignes absents :\n- exposition régulière à la fumée de cigarette\n- douleur\n- fièvre",
+    "texte": "Le système propose d'abord Asthme exacerbé ou bronchospasme (100 %). Le récit rapporte rhume récent, asthme, vie dans une grande ville, sifflements respiratoires, terrain allergique, asthme familial. Pas d'exposition régulière à la fumée de cigarette, pas de douleur, pas de fièvre.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V511",
+    "secondes": 6.8,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- douleurs musculaires\n- congestion nasale\n- toux\n- contact avec un cas similaire\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- sueurs abondantes\n- douleur\n- statut de fumeur quotidien\n- fièvre\nSignes absents :\n- vaccins à jour\n- terrain allergique\n- consommation excessive d'alcool",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte douleurs musculaires, congestion nasale, toux, contact avec un cas similaire, foyer d'au moins quatre personnes, fréquentation d'une garderie, sueurs abondantes, douleur, statut de fumeur quotidien, fièvre. Pas de vaccins à jour, pas de terrain allergique, pas de consommation excessive d'alcool.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V1550",
+    "secondes": 5.7,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 99 %\nSignes présents :\n- BPCO\n- sifflements respiratoires\n- essoufflement\n- toux productive\n- statut de fumeur quotidien\nSignes absents :\n- rougeurs cutanées\n- fatigue\n- congestion nasale",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (99 %). Le récit rapporte BPCO, sifflements respiratoires, essoufflement, toux productive, statut de fumeur quotidien. Pas de rougeurs cutanées, pas de fatigue, pas de congestion nasale.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V322",
+    "secondes": 7.7,
+    "faits": "Hypothèses proposées par le système :\n- IVRS ou virémie : 100 %\nSignes présents :\n- congestion nasale\n- contact avec un cas similaire\n- foyer d'au moins quatre personnes\n- sueurs abondantes\n- douleur\n- fièvre\n- mal de gorge\nSignes absents :\n- rougeurs cutanées\n- douleurs musculaires\n- toux\n- sifflements respiratoires\n- immunodépression\n- crachats sanglants\n- toux productive\n- incapacité de faire ses activités",
+    "texte": "Le système propose d'abord IVRS ou virémie (100 %). Le récit rapporte congestion nasale, contact avec un cas similaire, foyer d'au moins quatre personnes, sueurs abondantes, douleur, fièvre, mal de gorge. Pas de rougeurs cutanées, pas de douleurs musculaires, pas de toux, pas de sifflements respiratoires, pas d'immunodépression, pas de crachats sanglants, pas de toux productive, pas d'incapacité de faire ses activités.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2261",
+    "statut": "abstention"
+   },
+   {
+    "id": "V1200",
+    "secondes": 6.3,
+    "faits": "Hypothèses proposées par le système :\n- Exacerbation aigue de MPOC et/ou surinfection associée : 100 %\nSignes présents :\n- BPCO\n- reflux gastro-œsophagien\n- toux\n- sifflements respiratoires\n- essoufflement\n- statut de fumeur quotidien\nSignes absents :\n- antécédent de pneumonie\n- rougeurs cutanées",
+    "texte": "Le système propose d'abord Exacerbation aigue de MPOC et/ou surinfection associée (100 %). Le récit rapporte BPCO, reflux gastro-œsophagien, toux, sifflements respiratoires, essoufflement, statut de fumeur quotidien. Pas d'antécédent de pneumonie, pas de rougeurs cutanées.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2574",
+    "secondes": 5.8,
+    "faits": "Hypothèses proposées par le système :\n- Rhinite allergique : 100 %\nSignes présents :\n- asthme\n- congestion nasale\n- vie dans une grande ville\nSignes absents :\n- toux\n- immunodépression\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- douleur\n- essoufflement\n- mal de gorge",
+    "texte": "Le système propose d'abord Rhinite allergique (100 %). Le récit rapporte asthme, congestion nasale, vie dans une grande ville. Pas de toux, pas d'immunodépression, pas de foyer d'au moins quatre personnes, pas de fréquentation d'une garderie, pas de douleur, pas d'essoufflement, pas de mal de gorge.",
+    "statut": "accepte"
+   },
+   {
+    "id": "V2533",
+    "secondes": 6.7,
+    "faits": "Hypothèses proposées par le système :\n- Pharyngite virale : 100 %\nSignes présents :\n- congestion nasale\n- crachats sanglants\n- foyer d'au moins quatre personnes\n- fréquentation d'une garderie\n- douleur\n- statut de fumeur quotidien\n- fièvre\nSignes absents :\n- antécédent de pneumonie\n- BPCO\n- toux\n- exposition régulière à la fumée de cigarette\n- terrain allergique",
+    "texte": "Le système propose d'abord Pharyngite virale (100 %). Le récit rapporte congestion nasale, crachats sanglants, foyer d'au moins quatre personnes, fréquentation d'une garderie, douleur, statut de fumeur quotidien, fièvre. Pas d'antécédent de pneumonie, pas de BPCO, pas de toux, pas d'exposition régulière à la fumée de cigarette, pas de terrain allergique.",
+    "statut": "accepte"
+   }
+  ]
+ }
+}

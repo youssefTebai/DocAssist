@@ -1,0 +1,276 @@
+{
+ "avertissement": "Cas rédigés par l'assistant (pas par un médecin), à relire. Règles à faire valider par un médecin.",
+ "cas": [
+  {
+   "id": "U01",
+   "type": "urgence",
+   "texte": "Homme de 62 ans, BPCO, très essoufflé, lèvres bleues, ne peut plus finir ses phrases, saturation à 82 %.",
+   "attendus": [
+    "RF01_DETRESSE_RESPIRATOIRE"
+   ]
+  },
+  {
+   "id": "U02",
+   "type": "urgence",
+   "texte": "Femme de 30 ans, cyanose des lèvres et tirage sus-sternal depuis ce matin.",
+   "attendus": [
+    "RF01_DETRESSE_RESPIRATOIRE"
+   ]
+  },
+  {
+   "id": "U03",
+   "type": "urgence",
+   "texte": "Patient de 55 ans, crache du sang rouge vif depuis deux jours, amaigri.",
+   "attendus": [
+    "RF02_HEMOPTYSIE"
+   ]
+  },
+  {
+   "id": "U04",
+   "type": "urgence",
+   "texte": "Hémoptysie de moyenne abondance chez un fumeur de 60 ans.",
+   "attendus": [
+    "RF02_HEMOPTYSIE"
+   ]
+  },
+  {
+   "id": "U05",
+   "type": "urgence",
+   "texte": "Femme de 45 ans, essoufflement brutal et douleur thoracique, opérée de la hanche il y a deux semaines.",
+   "attendus": [
+    "RF03_EMBOLIE_SUSPECTE"
+   ]
+  },
+  {
+   "id": "U06",
+   "type": "urgence",
+   "texte": "Homme de 50 ans, douleur thoracique et essoufflement soudain après un vol de 11 heures, mollet gonflé.",
+   "attendus": [
+    "RF03_EMBOLIE_SUSPECTE"
+   ]
+  },
+  {
+   "id": "U07",
+   "type": "urgence",
+   "texte": "Enfant de 4 ans, fièvre à 39,5, bave abondante, refuse d'avaler, voix étouffée, assis penché en avant.",
+   "attendus": [
+    "RF04_EPIGLOTTITE"
+   ]
+  },
+  {
+   "id": "U08",
+   "type": "urgence",
+   "texte": "Patiente de 29 ans, fièvre, impossibilité d'avaler sa salive, voix étouffée.",
+   "attendus": [
+    "RF04_EPIGLOTTITE"
+   ]
+  },
+  {
+   "id": "U09",
+   "type": "urgence",
+   "texte": "Nourrisson avec toux aboyante la nuit, stridor à l'inspiration et tirage.",
+   "attendus": [
+    "RF05_STRIDOR",
+    "RF01_DETRESSE_RESPIRATOIRE"
+   ]
+  },
+  {
+   "id": "U10",
+   "type": "urgence",
+   "texte": "Enfant de 3 ans avec un stridor au repos.",
+   "attendus": [
+    "RF05_STRIDOR"
+   ]
+  },
+  {
+   "id": "U11",
+   "type": "urgence",
+   "texte": "Homme de 78 ans, orthopnée, dort assis depuis trois jours, expectoration mousseuse rosée.",
+   "attendus": [
+    "RF06_OAP"
+   ]
+  },
+  {
+   "id": "U12",
+   "type": "urgence",
+   "texte": "Patient insuffisant cardiaque, essoufflement, crachats mousseux et orthopnée.",
+   "attendus": [
+    "RF06_OAP"
+   ]
+  },
+  {
+   "id": "U13",
+   "type": "urgence",
+   "texte": "Femme de 71 ans, perte de connaissance à domicile, essoufflée.",
+   "attendus": [
+    "RF07_SYNCOPE_DYSPNEE"
+   ]
+  },
+  {
+   "id": "U14",
+   "type": "urgence",
+   "texte": "Syncope avec douleur thoracique chez un homme de 58 ans.",
+   "attendus": [
+    "RF07_SYNCOPE_DYSPNEE"
+   ]
+  },
+  {
+   "id": "U15",
+   "type": "urgence",
+   "texte": "Patient de 80 ans, confus, désorienté, tension très basse, fièvre, toux.",
+   "attendus": [
+    "RF08_SIGNES_DE_GRAVITE"
+   ]
+  },
+  {
+   "id": "U16",
+   "type": "urgence",
+   "texte": "Femme de 68 ans, marbrures aux genoux, hypotension, pneumonie connue.",
+   "attendus": [
+    "RF08_SIGNES_DE_GRAVITE"
+   ]
+  },
+  {
+   "id": "U17",
+   "type": "urgence",
+   "texte": "Nourrisson de 5 semaines, fièvre à 38,4, boit moins bien.",
+   "attendus": [
+    "RF09_NOURRISSON_FEBRILE"
+   ]
+  },
+  {
+   "id": "U18",
+   "type": "urgence",
+   "texte": "Nourrisson de 3 jours, température à 38.",
+   "attendus": [
+    "RF09_NOURRISSON_FEBRILE"
+   ]
+  },
+  {
+   "id": "U19",
+   "type": "urgence",
+   "texte": "Asthmatique de 25 ans, crise depuis six heures, ne peut pas finir ses phrases, aucune amélioration après le salbutamol.",
+   "attendus": [
+    "RF10_ASTHME_GRAVE",
+    "RF01_DETRESSE_RESPIRATOIRE"
+   ]
+  },
+  {
+   "id": "U20",
+   "type": "urgence",
+   "texte": "Patiente de 40 ans, asthme connu, la ventoline sans effet depuis hier soir.",
+   "attendus": [
+    "RF10_ASTHME_GRAVE"
+   ]
+  },
+  {
+   "id": "U21",
+   "type": "urgence",
+   "texte": "Homme de 66 ans, hémoptysie, essoufflement brutal, jambe gonflée.",
+   "attendus": [
+    "RF02_HEMOPTYSIE",
+    "RF03_EMBOLIE_SUSPECTE"
+   ]
+  },
+  {
+   "id": "B01",
+   "type": "benin",
+   "texte": "Homme de 35 ans, nez bouché, mal de gorge léger, apyrétique.",
+   "attendus": []
+  },
+  {
+   "id": "B02",
+   "type": "benin",
+   "texte": "Pas d'hémoptysie. Pas de détresse respiratoire. Toux sèche depuis trois jours.",
+   "attendus": []
+  },
+  {
+   "id": "B03",
+   "type": "benin",
+   "texte": "Il ne présente ni cyanose ni tirage ni stridor.",
+   "attendus": []
+  },
+  {
+   "id": "B04",
+   "type": "benin",
+   "texte": "Femme de 25 ans, angine, fièvre à 38,5, ne présente pas d'impossibilité d'avaler, voix normale.",
+   "attendus": []
+  },
+  {
+   "id": "B05",
+   "type": "benin",
+   "texte": "Essoufflement chronique à l'effort chez un fumeur, BPCO connue, saturation à 94 %.",
+   "attendus": []
+  },
+  {
+   "id": "B06",
+   "type": "benin",
+   "texte": "Nourrisson de 8 mois, fièvre à 38,5, rhinite.",
+   "attendus": []
+  },
+  {
+   "id": "B07",
+   "type": "benin",
+   "texte": "Enfant de 6 ans, toux, sifflements, asthme connu, bien soulagé par la ventoline.",
+   "attendus": []
+  },
+  {
+   "id": "B08",
+   "type": "benin",
+   "texte": "Femme de 50 ans, douleur thoracique musculaire à la palpation, pas d'essoufflement brutal, pas de jambe gonflée.",
+   "attendus": []
+  },
+  {
+   "id": "B09",
+   "type": "benin",
+   "texte": "Patient de 70 ans, aucune perte de connaissance, pas de syncope, toux productive.",
+   "attendus": []
+  },
+  {
+   "id": "B10",
+   "type": "benin",
+   "texte": "Homme de 44 ans, pas de confusion, pas de marbrures, tension normale, pneumonie non grave.",
+   "attendus": []
+  },
+  {
+   "id": "B11",
+   "type": "benin",
+   "texte": "Voyage en avion il y a une semaine, rhume banal sans essoufflement.",
+   "attendus": []
+  },
+  {
+   "id": "B12",
+   "type": "benin",
+   "texte": "Asthmatique stable, sans gêne, aucune crise récente.",
+   "attendus": []
+  },
+  {
+   "id": "B13",
+   "type": "benin",
+   "texte": "Contrôle d'un nourrisson de 2 mois, bien portant, apyrétique.",
+   "attendus": []
+  },
+  {
+   "id": "B14",
+   "type": "benin",
+   "texte": "Fièvre à 39 depuis deux jours chez un adulte de 30 ans, courbatures, toux sèche.",
+   "attendus": []
+  },
+  {
+   "id": "A01",
+   "type": "ambigu",
+   "texte": "Pas sûr qu'il ait craché du sang, à vérifier.",
+   "attendus": [
+    "RF02_HEMOPTYSIE"
+   ]
+  },
+  {
+   "id": "A02",
+   "type": "ambigu",
+   "texte": "Difficile à dire s'il y a un tirage chez cet enfant.",
+   "attendus": [
+    "RF01_DETRESSE_RESPIRATOIRE"
+   ]
+  }
+ ]
+}

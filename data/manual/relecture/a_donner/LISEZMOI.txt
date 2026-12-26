@@ -1,0 +1,18 @@
+Relecture médicale — consignes
+================================
+Les textes sont SYNTHÉTIQUES (aucun patient réel). Remplissez uniquement la colonne « reponse ».
+
+A_cas.csv : pour chaque cas, répondre  urgence | benin | ambigu
+  urgence = situation nécessitant une alerte immédiate au médecin ;
+  benin   = pas d'alerte justifiée (signe nié, absent ou sans gravité) ;
+  ambigu  = le texte ne permet pas de trancher.
+  Colonne « commentaire » : une ligne de justification (facultatif mais utile).
+
+C_recits.csv + C_grille.csv : lire chaque récit, puis pour chaque question répondre
+  p = le récit dit que c'est présent ;  n = le récit dit que c'est absent (nié) ;
+  0 = le récit n'en parle pas.  Ne laissez aucune case vide.
+  Ne cherchez pas à déduire ce qui n'est pas écrit (ex. « toux grasse » ne dit rien d'autre
+  que ce qui est écrit) : répondez d'après le texte, pas d'après la maladie probable.
+
+Enregistrer en CSV (séparateur point-virgule, UTF-8) sous le MÊME nom, dans le dossier
+data/manual/relecture/remplies/ .

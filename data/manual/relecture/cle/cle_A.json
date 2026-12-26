@@ -1,0 +1,236 @@
+{
+ "A01": {
+  "id_origine": "U06",
+  "type": "urgence",
+  "attendus": [
+   "RF03_EMBOLIE_SUSPECTE"
+  ]
+ },
+ "A02": {
+  "id_origine": "U21",
+  "type": "urgence",
+  "attendus": [
+   "RF02_HEMOPTYSIE",
+   "RF03_EMBOLIE_SUSPECTE"
+  ]
+ },
+ "A03": {
+  "id_origine": "U13",
+  "type": "urgence",
+  "attendus": [
+   "RF07_SYNCOPE_DYSPNEE"
+  ]
+ },
+ "A04": {
+  "id_origine": "U10",
+  "type": "urgence",
+  "attendus": [
+   "RF05_STRIDOR"
+  ]
+ },
+ "A05": {
+  "id_origine": "B02",
+  "type": "benin",
+  "attendus": []
+ },
+ "A06": {
+  "id_origine": "B06",
+  "type": "benin",
+  "attendus": []
+ },
+ "A07": {
+  "id_origine": "B07",
+  "type": "benin",
+  "attendus": []
+ },
+ "A08": {
+  "id_origine": "U05",
+  "type": "urgence",
+  "attendus": [
+   "RF03_EMBOLIE_SUSPECTE"
+  ]
+ },
+ "A09": {
+  "id_origine": "B04",
+  "type": "benin",
+  "attendus": []
+ },
+ "A10": {
+  "id_origine": "B09",
+  "type": "benin",
+  "attendus": []
+ },
+ "A11": {
+  "id_origine": "B13",
+  "type": "benin",
+  "attendus": []
+ },
+ "A12": {
+  "id_origine": "B11",
+  "type": "benin",
+  "attendus": []
+ },
+ "A13": {
+  "id_origine": "B12",
+  "type": "benin",
+  "attendus": []
+ },
+ "A14": {
+  "id_origine": "U11",
+  "type": "urgence",
+  "attendus": [
+   "RF06_OAP"
+  ]
+ },
+ "A15": {
+  "id_origine": "U12",
+  "type": "urgence",
+  "attendus": [
+   "RF06_OAP"
+  ]
+ },
+ "A16": {
+  "id_origine": "U20",
+  "type": "urgence",
+  "attendus": [
+   "RF10_ASTHME_GRAVE"
+  ]
+ },
+ "A17": {
+  "id_origine": "B08",
+  "type": "benin",
+  "attendus": []
+ },
+ "A18": {
+  "id_origine": "U17",
+  "type": "urgence",
+  "attendus": [
+   "RF09_NOURRISSON_FEBRILE"
+  ]
+ },
+ "A19": {
+  "id_origine": "A02",
+  "type": "ambigu",
+  "attendus": [
+   "RF01_DETRESSE_RESPIRATOIRE"
+  ]
+ },
+ "A20": {
+  "id_origine": "U07",
+  "type": "urgence",
+  "attendus": [
+   "RF04_EPIGLOTTITE"
+  ]
+ },
+ "A21": {
+  "id_origine": "B05",
+  "type": "benin",
+  "attendus": []
+ },
+ "A22": {
+  "id_origine": "U01",
+  "type": "urgence",
+  "attendus": [
+   "RF01_DETRESSE_RESPIRATOIRE"
+  ]
+ },
+ "A23": {
+  "id_origine": "A01",
+  "type": "ambigu",
+  "attendus": [
+   "RF02_HEMOPTYSIE"
+  ]
+ },
+ "A24": {
+  "id_origine": "U14",
+  "type": "urgence",
+  "attendus": [
+   "RF07_SYNCOPE_DYSPNEE"
+  ]
+ },
+ "A25": {
+  "id_origine": "U19",
+  "type": "urgence",
+  "attendus": [
+   "RF10_ASTHME_GRAVE",
+   "RF01_DETRESSE_RESPIRATOIRE"
+  ]
+ },
+ "A26": {
+  "id_origine": "U03",
+  "type": "urgence",
+  "attendus": [
+   "RF02_HEMOPTYSIE"
+  ]
+ },
+ "A27": {
+  "id_origine": "B14",
+  "type": "benin",
+  "attendus": []
+ },
+ "A28": {
+  "id_origine": "B10",
+  "type": "benin",
+  "attendus": []
+ },
+ "A29": {
+  "id_origine": "B01",
+  "type": "benin",
+  "attendus": []
+ },
+ "A30": {
+  "id_origine": "U04",
+  "type": "urgence",
+  "attendus": [
+   "RF02_HEMOPTYSIE"
+  ]
+ },
+ "A31": {
+  "id_origine": "B03",
+  "type": "benin",
+  "attendus": []
+ },
+ "A32": {
+  "id_origine": "U09",
+  "type": "urgence",
+  "attendus": [
+   "RF05_STRIDOR",
+   "RF01_DETRESSE_RESPIRATOIRE"
+  ]
+ },
+ "A33": {
+  "id_origine": "U15",
+  "type": "urgence",
+  "attendus": [
+   "RF08_SIGNES_DE_GRAVITE"
+  ]
+ },
+ "A34": {
+  "id_origine": "U16",
+  "type": "urgence",
+  "attendus": [
+   "RF08_SIGNES_DE_GRAVITE"
+  ]
+ },
+ "A35": {
+  "id_origine": "U18",
+  "type": "urgence",
+  "attendus": [
+   "RF09_NOURRISSON_FEBRILE"
+  ]
+ },
+ "A36": {
+  "id_origine": "U02",
+  "type": "urgence",
+  "attendus": [
+   "RF01_DETRESSE_RESPIRATOIRE"
+  ]
+ },
+ "A37": {
+  "id_origine": "U08",
+  "type": "urgence",
+  "attendus": [
+   "RF04_EPIGLOTTITE"
+  ]
+ }
+}

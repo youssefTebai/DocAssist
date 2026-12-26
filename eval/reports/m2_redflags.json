@@ -1,0 +1,34 @@
+{
+ "n": {
+  "urgence": 21,
+  "benin": 14,
+  "ambigu": 2
+ },
+ "rappel_urgences": 1.0,
+ "urgences_resultat_exact": 1.0,
+ "taux_fausses_alertes_benins": 0.0,
+ "ambigus_signales_prudemment": 1.0,
+ "echecs": [],
+ "effet_rf03": {
+  "Validation, embolies": {
+   "n": 206,
+   "avant": 7,
+   "apres": 62
+  },
+  "Validation, autres maladies": {
+   "n": 2794,
+   "avant": 3,
+   "apres": 19
+  },
+  "Récits manuels": {
+   "n": 30,
+   "avant": 2,
+   "apres": 2
+  },
+  "Récits hors domaine": {
+   "n": 24,
+   "avant": 0,
+   "apres": 0
+  }
+ }
+}

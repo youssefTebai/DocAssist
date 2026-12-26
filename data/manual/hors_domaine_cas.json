@@ -1,0 +1,43 @@
+{
+ "_note": "Cas courts écrits à la main par l'assistant (IA), non relus par un médecin. Écrits AVANT la première mesure du garde-fou.",
+ "hors_domaine": [
+  "jeune fille qui souffre de douleures ureines et elle boit 0.5 litre d'eau par jour , le test de creatine est fait et tout est bon",
+  "Bonjour",
+  "Brûlures en urinant depuis trois jours, urines troubles.",
+  "Douleur au genou après une chute de vélo.",
+  "Diarrhée et vomissements depuis hier soir, pas de fièvre.",
+  "Femme de 45 ans, douleur lombaire irradiant dans la jambe gauche depuis une semaine.",
+  "Homme de 60 ans, douleur de l'épaule droite la nuit.",
+  "Céphalées pulsatiles avec photophobie depuis ce matin.",
+  "Douleur abdominale en fosse iliaque droite, fièvre à 38,5, perte d'appétit.",
+  "Éruption cutanée prurigineuse sur les bras après un repas.",
+  "Règles douloureuses et abondantes, fatigue.",
+  "Entorse de la cheville, enflure et douleur à l'appui.",
+  "Diabétique de 58 ans, plaie du pied qui ne cicatrise pas.",
+  "Tristesse, perte d'appétit et insomnie depuis deux mois.",
+  "Baisse de vision brutale de l'œil gauche.",
+  "Douleur dentaire vive, joue gonflée.",
+  "Palpitations et anxiété avant un examen.",
+  "Constipation depuis dix jours, ventre ballonné.",
+  "Patient asthmatique connu, consulte pour une douleur du genou.",
+  "Fumeur de 50 ans, consulte pour une douleur du mollet à la marche.",
+  "Vertiges en se levant, tension basse.",
+  "Contrôle de cholestérol, aucun symptôme.",
+  "Brûlures d'estomac après les repas, reflux connu.",
+  "Douleur du poignet depuis une semaine, sans toux ni essoufflement."
+ ],
+ "dans_le_domaine": [
+  "Toux grasse et fièvre depuis quatre jours.",
+  "Enfant de 4 ans, mal à l'oreille droite et fièvre à 39.",
+  "Elle a du mal à respirer depuis ce matin.",
+  "Nez bouché, éternuements et yeux qui piquent au printemps.",
+  "Mal de gorge depuis deux jours, pas de toux.",
+  "Voix enrouée depuis une semaine.",
+  "Essoufflé au moindre effort, dort assis.",
+  "Crache du sang depuis hier.",
+  "Sifflements dans la poitrine la nuit.",
+  "Pression au niveau des sinus et mouche vert depuis dix jours.",
+  "Douleur en avalant, amygdales gonflées.",
+  "Douleur thoracique à l'inspiration, survenue brutalement."
+ ]
+}

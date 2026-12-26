@@ -1,0 +1,6 @@
+{
+ "modele": "w2v",
+ "seed": 44,
+ "secondes_entrainement": 72.6,
+ "secondes_prediction_val": 0.56
+}

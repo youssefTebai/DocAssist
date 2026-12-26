@@ -1,0 +1,16 @@
+.venv/
+data/raw/
+data/processed/
+models/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.superpowers/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+Workshop5_*.ipynb
+*.pdf
+requirements_w5.txt
+RAPPORT_ET_PROMPT.md
+logs/

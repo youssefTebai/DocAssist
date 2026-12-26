@@ -1,0 +1,145 @@
+{
+  "C": 100.0,
+  "accuracy_by_age_band": {
+    "18-39": {
+      "accuracy": 0.993776,
+      "n": 964
+    },
+    "40-64": {
+      "accuracy": 0.99501,
+      "n": 1002
+    },
+    "<18": {
+      "accuracy": 0.998322,
+      "n": 596
+    },
+    ">=65": {
+      "accuracy": 0.993151,
+      "n": 438
+    }
+  },
+  "accuracy_by_pathology": {
+    "Acute COPD exacerbation / infection": {
+      "accuracy": 1.0,
+      "n": 115
+    },
+    "Acute laryngitis": {
+      "accuracy": 0.994681,
+      "n": 188
+    },
+    "Acute otitis media": {
+      "accuracy": 1.0,
+      "n": 192
+    },
+    "Acute pulmonary edema": {
+      "accuracy": 0.992754,
+      "n": 138
+    },
+    "Allergic sinusitis": {
+      "accuracy": 1.0,
+      "n": 118
+    },
+    "Bronchiectasis": {
+      "accuracy": 1.0,
+      "n": 128
+    },
+    "Bronchitis": {
+      "accuracy": 1.0,
+      "n": 196
+    },
+    "Bronchospasm / acute asthma exacerbation": {
+      "accuracy": 1.0,
+      "n": 122
+    },
+    "Chronic rhinosinusitis": {
+      "accuracy": 1.0,
+      "n": 150
+    },
+    "Epiglottitis": {
+      "accuracy": 0.975806,
+      "n": 124
+    },
+    "Influenza": {
+      "accuracy": 0.994949,
+      "n": 198
+    },
+    "Pneumonia": {
+      "accuracy": 1.0,
+      "n": 192
+    },
+    "Pulmonary embolism": {
+      "accuracy": 1.0,
+      "n": 206
+    },
+    "URTI": {
+      "accuracy": 0.997908,
+      "n": 478
+    },
+    "Viral pharyngitis": {
+      "accuracy": 0.982418,
+      "n": 455
+    }
+  },
+  "accuracy_by_sex": {
+    "F": {
+      "accuracy": 0.996026,
+      "n": 1510
+    },
+    "M": {
+      "accuracy": 0.99396,
+      "n": 1490
+    }
+  },
+  "calibration": {
+    "brier_after": 0.008066,
+    "brier_before": 0.008097,
+    "ece_after": 0.00323,
+    "ece_before": 0.002895,
+    "temperature": 1.041602
+  },
+  "limites": [
+    "Données synthétiques DDXPlus : ces chiffres ne sont pas une performance clinique.",
+    "Le modèle reçoit d'emblée toutes les evidences binaires ; les evidences catégorielles et à choix multiples (en moyenne 11.2 par patient) sont écartées.",
+    "C et la température sont choisis sur la validation : ces chiffres sont légèrement optimistes. Le jeu de test n'a pas été lu.",
+    "Petits effectifs par pathologie en validation (minimum 115) : les exactitudes par pathologie ont de larges marges d'erreur."
+  ],
+  "logreg": {
+    "brier": 0.008097,
+    "ece": 0.001346,
+    "top1": 0.995,
+    "top3": 1.0,
+    "top5": 1.0
+  },
+  "mean_nonbinary_dropped_train": 11.179357,
+  "n_evidences": 40,
+  "n_patients": {
+    "test": 3000,
+    "train": 14000,
+    "val": 3000
+  },
+  "pathologies": [
+    "Acute COPD exacerbation / infection",
+    "Acute laryngitis",
+    "Acute otitis media",
+    "Acute pulmonary edema",
+    "Allergic sinusitis",
+    "Bronchiectasis",
+    "Bronchitis",
+    "Bronchospasm / acute asthma exacerbation",
+    "Chronic rhinosinusitis",
+    "Epiglottitis",
+    "Influenza",
+    "Pneumonia",
+    "Pulmonary embolism",
+    "URTI",
+    "Viral pharyngitis"
+  ],
+  "prior": {
+    "brier": 0.913336,
+    "ece": 4.8e-05,
+    "top1": 0.159333,
+    "top3": 0.379667,
+    "top5": 0.511
+  },
+  "seed": 42
+}

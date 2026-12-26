@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimedassist"
+version = "0.1.0"
+description = "Mini-MedAssist : copilote d'aide a la decision clinique (projet de cours NLP)"
+requires-python = ">=3.10,<3.13"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["eval"]
+filterwarnings = ["ignore:Proactor event loop:RuntimeWarning"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "eval"]
+extend-exclude = ["Workshop5_*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*.ipynb" = ["E501", "E701", "E702", "E731", "I001"]
+"src/minimedassist/nlp/lexicon.py" = ["E501"]
+"data/manual/*.py" = ["E501"]
+"eval/m2_extraction.py" = ["E501"]
+"notebooks/build_m2.py" = ["E501"]
+"eval/m2_redflags.py" = ["E501"]
+"eval/m3_pipeline.py" = ["E501"]
+"eval/m4_final.py" = ["E501"]
+"eval/relecture_*.py" = ["E501"]
+"eval/m3_retrieval.py" = ["E501"]
+"eval/llm_explication.py" = ["E501"]
+"eval/m3_hors_domaine.py" = ["E501"]
+"src/minimedassist/redflags.py" = ["E501"]
+"tests/test_redflags.py" = ["E501"]
+"tests/test_pipeline.py" = ["E501"]
+"src/minimedassist/nlp/bert.py" = ["E501"]

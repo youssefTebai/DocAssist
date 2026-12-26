@@ -1,0 +1,23 @@
+{
+ "modele": "bert",
+ "seed": 43,
+ "secondes_entrainement": 532.7,
+ "secondes_prediction_val": 9.52,
+ "historique": [
+  {
+   "epoque": 1,
+   "perte": 0.37971403660093034,
+   "f1_mentions_val": 0.8996778278222123
+  },
+  {
+   "epoque": 2,
+   "perte": 0.09257286172679492,
+   "f1_mentions_val": 0.9124757678196646
+  },
+  {
+   "epoque": 3,
+   "perte": 0.057158813370125634,
+   "f1_mentions_val": 0.91391067712502
+  }
+ ]
+}

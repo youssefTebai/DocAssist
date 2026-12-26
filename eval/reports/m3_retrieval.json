@@ -1,0 +1,43 @@
+{
+ "n_patients": 600,
+ "n_avec_requete": 600,
+ "hit_at_1_page": 0.23166666666666666,
+ "hit_at_3_page": 0.485,
+ "hit_at_1_par_pathologie": {
+  "Acute COPD exacerbation / infection": 0.40625,
+  "Acute laryngitis": 0.0,
+  "Acute otitis media": 0.0,
+  "Acute pulmonary edema": 0.15384615384615385,
+  "Allergic sinusitis": 0.041666666666666664,
+  "Bronchiectasis": 1.0,
+  "Bronchitis": 0.0,
+  "Bronchospasm / acute asthma exacerbation": 0.5217391304347826,
+  "Chronic rhinosinusitis": 0.0,
+  "Epiglottitis": 0.76,
+  "Influenza": 0.47368421052631576,
+  "Pneumonia": 0.0,
+  "Pulmonary embolism": 1.0,
+  "URTI": 0.011363636363636364,
+  "Viral pharyngitis": 0.0
+ },
+ "couverture_arguments_sources": 0.9716666666666667,
+ "phrases_citees": 1516,
+ "phrases_verifiees_mot_pour_mot": 1516,
+ "pages_courtes": {
+  "URTI": 2440,
+  "Viral pharyngitis": 460,
+  "Pulmonary embolism": 2250,
+  "Influenza": 7381,
+  "Bronchitis": 95,
+  "Pneumonia": 1583,
+  "Acute otitis media": 598,
+  "Acute laryngitis": 755,
+  "Chronic rhinosinusitis": 2651,
+  "Acute pulmonary edema": 1248,
+  "Bronchiectasis": 1734,
+  "Epiglottitis": 175,
+  "Bronchospasm / acute asthma exacerbation": 6476,
+  "Allergic sinusitis": 1498,
+  "Acute COPD exacerbation / infection": 2565
+ }
+}

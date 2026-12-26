@@ -1,0 +1,20 @@
+pandas>=2.0
+numpy>=1.24,<2.0
+scikit-learn>=1.10
+pydantic>=2
+matplotlib>=3.7
+pytest
+ruff
+nbformat
+nbclient
+ipykernel
+scipy
+joblib
+gensim>=4.3
+tensorflow-cpu==2.19.1   # 2.22 plante avec numpy 1.x (violation d'accès) ; 2.19.1 vérifié
+transformers>=4.40,<5
+streamlit>=1.30
+# torch (PyTorch) à installer à part, build CUDA adaptée au pilote NVIDIA :
+#   pilote CUDA 11.x : pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu118
+#   pilote récent    : pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# (le projet ne dépend pas de rank_bm25 : BM25 est implémenté dans minimedassist/sources/retrieval.py)

@@ -1,0 +1,6 @@
+{
+ "modele": "rules",
+ "seed": 42,
+ "secondes_entrainement": 0.0,
+ "secondes_prediction_val": 4.47
+}

@@ -1,0 +1,118 @@
+{
+ "validation": {
+  "n": 3000,
+  "sans_garde": {
+   "couverture": 1.0,
+   "precision": 0.9786666666666667
+  },
+  "avec_garde": {
+   "couverture": 0.937,
+   "precision": 0.9807897545357525
+  },
+  "abstentions_par_pathologie": {
+   "Acute COPD exacerbation / infection": 0,
+   "Acute laryngitis": 18,
+   "Acute otitis media": 38,
+   "Acute pulmonary edema": 42,
+   "Allergic sinusitis": 8,
+   "Bronchiectasis": 2,
+   "Bronchitis": 0,
+   "Bronchospasm / acute asthma exacerbation": 0,
+   "Chronic rhinosinusitis": 22,
+   "Epiglottitis": 10,
+   "Influenza": 4,
+   "Pneumonia": 1,
+   "Pulmonary embolism": 18,
+   "URTI": 2,
+   "Viral pharyngitis": 24
+  }
+ },
+ "hors_domaine": {
+  "n": 24,
+  "repond_sans_garde": 13,
+  "repond_avec_garde": 0,
+  "arretes_par_le_garde": [
+   "jeune fille qui souffre de douleures ureines et elle boit 0.5 litre d'eau par jour , le test de creatine est fait et tout est bon",
+   "Bonjour",
+   "Brûlures en urinant depuis trois jours, urines troubles.",
+   "Douleur au genou après une chute de vélo.",
+   "Diarrhée et vomissements depuis hier soir, pas de fièvre.",
+   "Femme de 45 ans, douleur lombaire irradiant dans la jambe gauche depuis une semaine.",
+   "Homme de 60 ans, douleur de l'épaule droite la nuit.",
+   "Céphalées pulsatiles avec photophobie depuis ce matin.",
+   "Douleur abdominale en fosse iliaque droite, fièvre à 38,5, perte d'appétit.",
+   "Éruption cutanée prurigineuse sur les bras après un repas.",
+   "Règles douloureuses et abondantes, fatigue.",
+   "Entorse de la cheville, enflure et douleur à l'appui.",
+   "Diabétique de 58 ans, plaie du pied qui ne cicatrise pas.",
+   "Tristesse, perte d'appétit et insomnie depuis deux mois.",
+   "Baisse de vision brutale de l'œil gauche.",
+   "Douleur dentaire vive, joue gonflée.",
+   "Palpitations et anxiété avant un examen.",
+   "Constipation depuis dix jours, ventre ballonné.",
+   "Patient asthmatique connu, consulte pour une douleur du genou.",
+   "Fumeur de 50 ans, consulte pour une douleur du mollet à la marche.",
+   "Vertiges en se levant, tension basse.",
+   "Contrôle de cholestérol, aucun symptôme.",
+   "Brûlures d'estomac après les repas, reflux connu.",
+   "Douleur du poignet depuis une semaine, sans toux ni essoufflement."
+  ],
+  "reponses": []
+ },
+ "dans_le_domaine": {
+  "n": 12,
+  "repond_sans_garde": 10,
+  "repond_avec_garde": 10,
+  "arretes_par_le_garde": [],
+  "reponses": [
+   "Toux grasse et fièvre depuis quatre jours.",
+   "Enfant de 4 ans, mal à l'oreille droite et fièvre à 39.",
+   "Nez bouché, éternuements et yeux qui piquent au printemps.",
+   "Mal de gorge depuis deux jours, pas de toux.",
+   "Voix enrouée depuis une semaine.",
+   "Essoufflé au moindre effort, dort assis.",
+   "Crache du sang depuis hier.",
+   "Sifflements dans la poitrine la nuit.",
+   "Douleur en avalant, amygdales gonflées.",
+   "Douleur thoracique à l'inspiration, survenue brutalement."
+  ]
+ },
+ "recits_manuels": {
+  "n": 30,
+  "repond_sans_garde": 30,
+  "repond_avec_garde": 30,
+  "arretes_par_le_garde": [],
+  "reponses": [
+   "Homme de 58 ans, fumeur d'un paquet par jour depuis trente ans. Il consulte pour une toux grasse avec des crachats jaunâtres depuis une semaine et un essoufflement à l'effort. Pas de fièvre. BPCO connue. Aucune hémoptysie.",
+   "Femme de 24 ans, mal de gorge intense depuis deux jours avec fièvre à 38,5 et frissons. Elle travaille en crèche. Ni toux ni nez qui coule.",
+   "Enfant de 4 ans amené par sa mère : toux rauque, voix éraillée depuis hier soir, un peu de fièvre. Il va à la garderie, ses vaccins sont à jour. Il ne présente pas de gêne respiratoire.",
+   "Patient de 72 ans, insuffisant cardiaque connu et hypertendu. Dyspnée croissante depuis une semaine, œdèmes des chevilles, toux sèche. Il n'a pas de fièvre et ne fume pas.",
+   "Femme de 31 ans, asthmatique connue, sa mère aussi. Gêne respiratoire avec sifflements, surtout la nuit, depuis trois jours après un rhume. Apyrétique.",
+   "Jeune homme de 19 ans, douleur thoracique vive à droite, majorée par l'inspiration profonde, d'apparition brutale, avec essoufflement. Pas de toux, pas de fièvre.",
+   "Femme de 45 ans, opérée du genou il y a trois semaines. Douleur du mollet puis essoufflement brutal et crachats sanglants. Absence de fièvre.",
+   "Homme de 35 ans, nez bouché avec écoulement clair depuis trois jours, mal de gorge léger, courbatures. Sa fille a le même rhume. Pas de fièvre, pas de toux.",
+   "Patiente de 66 ans, toux avec expectoration verdâtre depuis quatre jours, frissons, sueurs, fièvre à 39,2. Douleur à droite quand elle inspire. Très fatiguée, alitée depuis hier. Pas de sang dans les crachats.",
+   "Enfant de 2 ans, fièvre à 39, nez qui coule depuis trois jours, pleure en se tenant l'oreille droite. Il est en crèche et vit avec ses parents et ses deux frères. Pas de toux.",
+   "Homme de 50 ans, voix enrouée depuis une semaine, gorge irritée, toux sèche. Il fume tous les jours et boit de l'alcool de façon excessive. Pas de fièvre ni de difficulté respiratoire.",
+   "Femme de 28 ans, terrain allergique connu. Nez qui coule clair, éternuements, démangeaisons, comme chaque printemps. Pas de fièvre, pas de toux, gorge normale sans douleur.",
+   "Patient de 80 ans, essoufflement aigu, sueurs profuses, toux. Hypertendu et insuffisant cardiaque connu. Il ne fait pas de fièvre.",
+   "Fille de 9 ans, toux sèche et sifflements depuis ce soir. Son père est asthmatique et elle a déjà fait des crises d'asthme. Ses vaccins sont à jour. Elle n'a pas de fièvre.",
+   "Homme de 63 ans, BPCO sévère. Aggravation de la dyspnée, toux avec crachats purulents plus abondants que d'habitude, sifflements. Il fume encore vingt cigarettes par jour. Pas de fièvre.",
+   "Femme de 38 ans, immunodéprimée sous chimiothérapie. Fièvre à 38,8, toux, essoufflement, grande fatigue, frissons. Elle ne crache pas de sang.",
+   "Garçon de 7 ans, nez bouché et écoulement purulent depuis douze jours, douleur au niveau du visage, toux nocturne. Il a eu un rhume il y a une semaine. Pas de fièvre.",
+   "Femme de 55 ans, reflux gastro-œsophagien connu, toux sèche chronique, voix rauque le matin. Non fumeuse, pas d'essoufflement, pas de fièvre.",
+   "Homme de 41 ans, fièvre brutale à 40, douleurs musculaires diffuses, toux sèche, fatigue intense, cloué au lit. Plusieurs collègues sont grippés. Pas de mal de gorge ni de nez qui coule.",
+   "Nourrisson de 8 mois, toux et nez qui coule, refuse le biberon, fièvre modérée. Son frère aîné est enrhumé. Il vit avec ses parents et deux frères et sœurs.",
+   "Patiente de 29 ans, grande fatigue, mal de gorge très intense avec impossibilité d'avaler, voix étouffée, fièvre élevée, gêne respiratoire. Pas de toux.",
+   "Homme de 47 ans, toux depuis trois mois, parfois du sang dans les crachats, perte d'appétit, sueurs, fatigue. Il fume tous les jours. Pas de fièvre.",
+   "Femme de 71 ans, a perdu connaissance à son domicile. Essoufflée, douleur à la poitrine. Opérée de la hanche il y a deux semaines. Ni toux ni fièvre.",
+   "Patient de 33 ans, exposé à la fumée de cigarette à domicile. Toux productive chronique avec crachats abondants au réveil, infections pulmonaires à répétition, a déjà eu une pneumonie. Aucune hémoptysie, pas de fièvre.",
+   "Jeune femme de 22 ans, mal de gorge avec fièvre modérée. Vit en colocation à cinq, en plein centre d'une grande ville. Elle ne tousse pas et n'a pas le nez bouché.",
+   "Homme de 60 ans, essoufflement chronique avec sifflements, fume un paquet par jour, a déjà eu une pneumonie. Il n'est pas asthmatique.",
+   "Femme de 49 ans sous corticoïdes au long cours, immunodéprimée. Plaques rouges sur le torse, fièvre, toux, courbatures. Pas d'enflure.",
+   "Garçon de 12 ans, toux sèche irritative depuis deux semaines avec des quintes surtout la nuit, bon état général. Allergies connues aux acariens, mère asthmatique. Pas de fièvre.",
+   "Homme de 54 ans, douleur thoracique et essoufflement brutal, jambe gonflée et rouge, après un vol de dix heures la veille. Pas de fièvre, il ne tousse pas.",
+   "Femme de 36 ans, nez bouché permanent depuis des mois, douleur frontale. Ni fièvre ni toux. Elle ne fume pas."
+  ]
+ }
+}
