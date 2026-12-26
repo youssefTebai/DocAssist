@@ -1,4 +1,4 @@
-# Mini-MedAssist
+# DocAssist
 
 Copilote d'aide à la décision clinique **pour médecins** — projet de cours de NLP (calqué sur le Workshop 5 :
 BoW → LSTM → Word2Vec → attention + DistilBERT → déploiement Streamlit).
